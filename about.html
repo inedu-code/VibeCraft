@@ -1,0 +1,1086 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About VibeCraft – AI-Driven Sound Wellness | Our Story & Mission</title>
+    <meta name="description" content="Learn about VibeCraft's mission to transform mental wellness through AI-powered soundscapes. Discover our story, values, and the team behind the innovation.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Reset and Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #5D3FD3;
+            --primary-light: #7A5FD8;
+            --primary-soft: rgba(93, 63, 211, 0.1);
+            --secondary: #1BA1A3;
+            --secondary-light: #e0f0f1;
+            --accent: #FF6B8B;
+            --dark: #1A1A2E;
+            --light: #F8F9FF;
+            --gray: #6C757D;
+            --light-gray: #E9ECEF;
+            --transition: all 0.3s ease;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark);
+            background-color: var(--light);
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 600;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 700;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+        }
+
+        .text-center h2::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        h4 {
+            font-size: 1.3rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+            color: var(--gray);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        section {
+            padding: 100px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 1rem;
+            transition: var(--transition);
+            cursor: pointer;
+            border: none;
+            font-family: 'Montserrat', sans-serif;
+        }
+
+        .btn-primary {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--primary-light);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(93, 63, 211, 0.2);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            color: var(--primary);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-secondary:hover {
+            background-color: rgba(93, 63, 211, 0.1);
+            transform: translateY(-3px);
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 1.2rem;
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .section-title {
+            margin-bottom: 3rem;
+        }
+
+        /* Navigation */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: var(--primary);
+            display: flex;
+            align-items: center;
+        }
+
+        .logo span {
+            color: var(--secondary);
+        }
+
+        .logo i {
+            margin-right: 10px;
+            font-size: 2rem;
+        }
+
+        .nav-menu {
+            display: flex;
+        }
+
+        .nav-menu li {
+            margin-left: 2.5rem;
+        }
+
+        .nav-menu a {
+            font-weight: 500;
+            position: relative;
+            padding: 5px 0;
+        }
+
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--primary);
+            transition: var(--transition);
+        }
+
+        .nav-menu a:hover::after,
+        .nav-menu a.active::after {
+            width: 100%;
+        }
+
+        .nav-menu a.active {
+            color: var(--primary);
+        }
+
+        .hamburger {
+            display: none;
+            cursor: pointer;
+            font-size: 1.5rem;
+            color: var(--dark);
+        }
+
+        /* Page Header */
+        .page-header {
+            padding-top: 180px;
+            padding-bottom: 80px;
+            background: linear-gradient(135deg, rgba(93, 63, 211, 0.05) 0%, rgba(27, 161, 163, 0.05) 100%);
+            text-align: center;
+        }
+
+        .page-header h1 {
+            margin-bottom: 1rem;
+        }
+
+        .page-header h1 span {
+            color: var(--primary);
+        }
+
+        .page-header p {
+            font-size: 1.2rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb {
+            margin-top: 20px;
+            color: var(--gray);
+        }
+
+        .breadcrumb a {
+            color: var(--primary);
+        }
+
+        .breadcrumb i {
+            margin: 0 10px;
+            font-size: 0.8rem;
+        }
+
+        /* Our Story Section */
+        .story {
+            background-color: white;
+        }
+
+        .story-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .story-text {
+            padding-right: 30px;
+        }
+
+        .story-text .lead {
+            font-size: 1.3rem;
+            font-weight: 500;
+            color: var(--dark);
+            margin-bottom: 2rem;
+        }
+
+        .story-image {
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+        }
+
+        .story-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .story-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* Mission & Vision */
+        .mission-vision {
+            background-color: var(--light);
+        }
+
+        .mv-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 40px;
+        }
+
+        .mv-card {
+            background-color: white;
+            padding: 50px;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .mv-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(93, 63, 211, 0.1);
+        }
+
+        .mv-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            color: white;
+            font-size: 2.5rem;
+        }
+
+        .mv-card h3 {
+            margin-bottom: 20px;
+        }
+
+        /* Values Section */
+        .values {
+            background-color: white;
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .value-card {
+            padding: 40px 30px;
+            border-radius: 10px;
+            background-color: var(--light);
+            transition: var(--transition);
+            text-align: center;
+        }
+
+        .value-card:hover {
+            background-color: var(--primary);
+            color: white;
+            transform: translateY(-10px);
+        }
+
+        .value-card:hover p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .value-icon {
+            width: 70px;
+            height: 70px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: var(--primary);
+            font-size: 1.8rem;
+            transition: var(--transition);
+        }
+
+        .value-card:hover .value-icon {
+            background-color: var(--secondary);
+            color: white;
+        }
+
+        .value-card h3 {
+            margin-bottom: 15px;
+        }
+
+        /* Team Section */
+        .team {
+            background-color: var(--light);
+        }
+
+        .team-intro {
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+
+        .team-member {
+            background-color: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+            transition: var(--transition);
+        }
+
+        .team-member:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(93, 63, 211, 0.15);
+        }
+
+        .member-photo {
+            width: 100%;
+            height: 300px;
+            overflow: hidden;
+        }
+
+        .member-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .team-member:hover .member-photo img {
+            transform: scale(1.1);
+        }
+
+        .member-info {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .member-info h3 {
+            margin-bottom: 5px;
+        }
+
+        .member-title {
+            color: var(--secondary);
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .member-bio {
+            font-size: 0.95rem;
+            margin-bottom: 20px;
+        }
+
+        .member-social {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .member-social a {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background-color: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+            color: var(--gray);
+        }
+
+        .member-social a:hover {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        .team-cta {
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 20px;
+            color: white;
+        }
+
+        .team-cta h3 {
+            color: white;
+            font-size: 2rem;
+        }
+
+        .team-cta p {
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .team-cta .btn {
+            background-color: white;
+            color: var(--primary);
+            margin-top: 20px;
+        }
+
+        .team-cta .btn:hover {
+            background-color: var(--light);
+            transform: translateY(-3px);
+        }
+
+        /* Advisory Board */
+        .advisory {
+            background-color: white;
+            padding: 80px 0;
+        }
+
+        .advisory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 50px;
+        }
+
+        .advisor-card {
+            text-align: center;
+            padding: 30px;
+            border-radius: 10px;
+            transition: var(--transition);
+        }
+
+        .advisor-card:hover {
+            background-color: var(--light);
+        }
+
+        .advisor-photo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            overflow: hidden;
+            border: 5px solid var(--light-gray);
+        }
+
+        .advisor-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .advisor-card h4 {
+            margin-bottom: 5px;
+        }
+
+        .advisor-title {
+            color: var(--primary);
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .advisor-credentials {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        /* Milestones Section */
+        .milestones {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .milestones::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('img/1\ \(5\).jpg') center/cover no-repeat;
+            opacity: 0.1;
+        }
+
+        .milestones h2,
+        .milestones p {
+            color: white;
+            position: relative;
+            z-index: 1;
+        }
+
+        .milestones h2::after {
+            background: linear-gradient(to right, white, rgba(255, 255, 255, 0.5));
+        }
+
+        .timeline {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .milestone-item {
+            text-align: center;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            backdrop-filter: blur(5px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .milestone-year {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .milestone-desc {
+            font-size: 1.1rem;
+        }
+
+        /* Contact CTA */
+        .contact-cta {
+            background-color: white;
+            text-align: center;
+            padding: 80px 0;
+        }
+
+        .contact-cta h2 {
+            max-width: 800px;
+            margin: 0 auto 20px;
+        }
+
+        .contact-cta p {
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 70px 0 30px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-logo i {
+            margin-right: 10px;
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+        }
+
+        .footer-about p {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .footer-links h4, .footer-contact h4 {
+            font-size: 1.3rem;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 10px;
+            color: white;
+        }
+
+        .footer-links h4::after, .footer-contact h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .footer-links ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links ul li a {
+            color: rgba(255, 255, 255, 0.7);
+            transition: var(--transition);
+        }
+
+        .footer-links ul li a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .footer-contact p {
+            color: rgba(255, 255, 255, 0.7);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-contact i {
+            margin-right: 10px;
+            color: var(--secondary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+
+        .social-icons a:hover {
+            background-color: var(--primary);
+            transform: translateY(-5px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            h1 {
+                font-size: 2.8rem;
+            }
+            
+            h2 {
+                font-size: 2.2rem;
+            }
+            
+            .story-content,
+            .mv-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+            }
+            
+            .story-text {
+                padding-right: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hamburger {
+                display: block;
+            }
+            
+            .nav-menu {
+                position: fixed;
+                top: 80px;
+                right: -100%;
+                width: 100%;
+                height: calc(100vh - 80px);
+                background-color: white;
+                flex-direction: column;
+                align-items: center;
+                padding-top: 50px;
+                transition: var(--transition);
+                box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-menu.active {
+                right: 0;
+            }
+            
+            .nav-menu li {
+                margin: 0 0 2.5rem 0;
+            }
+            
+            .page-header {
+                padding-top: 150px;
+            }
+            
+            section {
+                padding: 80px 0;
+            }
+            
+            .mv-card {
+                padding: 40px 30px;
+            }
+            
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 576px) {
+            h1 {
+                font-size: 2.3rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .page-header p {
+                font-size: 1.1rem;
+            }
+            
+            .team-cta {
+                padding: 30px;
+            }
+            
+            .team-cta h3 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <i class="fas fa-wave-square"></i>
+                Vibe<span>Craft</span>
+            </a>
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="index.html#services">What We Do</a></li>
+                <li><a href="index.html#audience">Who We Serve</a></li>
+                <li><a href="index.html#contact">Get Started</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>About <span>VibeCraft</span></h1>
+            <p>Where neuroscience meets sound — we're on a mission to harmonize minds through AI-powered wellness.</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> <i class="fas fa-chevron-right"></i> About
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Story -->
+    <section class="story">
+        <div class="container">
+            <div class="story-content">
+                <div class="story-text">
+                    <p class="section-subtitle">Our Story</p>
+                    <h2>The Journey from Sound to Wellness</h2>
+                    <p class="lead">It started with a simple question: Can sound truly heal?</p>
+                    <p>In 2025, our founder Dr. was researching the effects of music on patients with anxiety disorders when she noticed something remarkable. The same piece of music affected different patients in completely opposite ways. That's when the idea struck — what if sound could adapt to each individual's unique neurological patterns in real-time?</p>
+                    <p>VibeCraft was born from this insight. We brought together neuroscientists, AI engineers, and sound designers with a shared vision: to create technology that doesn't just play music, but truly listens to you. After three years of research, countless prototypes, and collaboration with therapists and wellness experts, we launched the first AI-driven platform that creates personalized soundscapes adapting to your biometric data.</p>
+                    <p>Today, VibeCraft is trusted by thousands of users, therapists, and wellness platforms worldwide. But our mission remains the same — to help people find their perfect sound for focus, calm, and emotional balance.</p>
+                </div>
+                <div class="story-image">
+                    <img src="Img/1 (6).jpg" alt="VibeCraft Team Working">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="mission-vision">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>To democratize sound therapy by making personalized, AI-driven wellness accessible to everyone, everywhere. We believe that the right sound at the right moment can transform mental health, enhance human potential, and create moments of peace in a chaotic world.</p>
+                </div>
+                <div class="mv-card">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>A world where sound becomes a primary tool for mental wellness — integrated into daily life, personalized to each individual, and backed by neuroscience. We envision a future where everyone has a personal sound companion that understands and supports their emotional journey.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Values -->
+    <section class="values">
+        <div class="container">
+            <div class="text-center">
+                <p class="section-subtitle">What We Stand For</p>
+                <h2 class="section-title">Our Core Values</h2>
+                <p>These principles guide everything we create and every decision we make.</p>
+            </div>
+            <div class="values-grid">
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Science First</h3>
+                    <p>Every soundscape we create is backed by neuroscience research and validated through clinical studies. We never compromise on scientific integrity.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Human-Centered</h3>
+                    <p>Technology should serve people, not the other way around. We design with empathy, putting user well-being at the core of everything we do.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Privacy by Design</h3>
+                    <p>Your biometric data is deeply personal. We built our platform with end-to-end encryption and never share or sell your information.</p>
+                </div>
+                <div class="value-card">
+                    <div class="value-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Inclusive Wellness</h3>
+                    <p>Sound therapy should benefit everyone. We're committed to making our technology accessible to neurodivergent individuals and underserved communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Milestones -->
+    <section class="milestones">
+        <div class="container">
+            <div class="text-center">
+                <p class="section-subtitle">Our Journey</p>
+                <h2 class="section-title">Key Milestones</h2>
+                <p>From a research project to a global wellness platform</p>
+            </div>
+            <div class="timeline">
+                <div class="milestone-item">
+                    <div class="milestone-year">2020</div>
+                    <div class="milestone-desc">Research begins at Stanford Neuroscience Lab</div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2021</div>
+                    <div class="milestone-desc">First prototype with 100 beta testers</div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2022</div>
+                    <div class="milestone-desc">Official launch with 10,000+ users</div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2023</div>
+                    <div class="milestone-desc">Partnership with leading wellness platforms</div>
+                </div>
+                <div class="milestone-item">
+                    <div class="milestone-year">2024</div>
+                    <div class="milestone-desc">Expanded to 15 countries, 50+ therapists</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <!-- Contact CTA -->
+    <section class="contact-cta" id="contact">
+        <div class="container">
+            <h2>Want to learn more about our story?</h2>
+            <p>We'd love to connect with you — whether you're curious about our technology, interested in partnerships, or just want to say hello.</p>
+            <a href="mailto:hello@vibecraft.ai" class="btn btn-primary">hello@vibecraft.ai</a>
+            <a href="https://www.vibecraft.ai" class="btn btn-secondary" style="margin-left: 15px;">Visit Our Site</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-wave-square"></i>
+                        Vibe<span>Craft</span>
+                    </div>
+                    <p>VibeCraft is an AI-driven platform that generates adaptive soundscapes and personalized music therapy for mental focus, mood regulation, and emotional wellness.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#services">What We Do</a></li>
+                        <li><a href="index.html#why-us">Why VibeCraft</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Info</h4>
+                    <p><i class="fas fa-envelope"></i> hello@vibecraft.ai</p>
+                    <p><i class="fas fa-globe"></i> www.vibecraft.ai</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Sound Wellness District, Tech Valley</p>
+                    <p><i class="fas fa-clock"></i> Mon-Fri: 9AM-6PM EST</p>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="currentYear"></span> VibeCraft. All Rights Reserved. | Sound That Knows You.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation Toggle
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu');
+        
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Update copyright year
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+        
+        // Header scroll effect
+        window.addEventListener('scroll', function() {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.padding = '10px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.1)';
+            } else {
+                header.style.padding = '20px 0';
+                header.style.boxShadow = '0 5px 20px rgba(0, 0, 0, 0.05)';
+            }
+        });
+    </script>
+</body>
+</html>
